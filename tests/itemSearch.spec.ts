@@ -1,0 +1,14 @@
+import { test, expect } from '@playwright/test';
+
+ test.beforeEach( async ({ page }) =>{
+    
+     await page.goto('https://www.demoblaze.com/')
+ })
+
+test('Item search Test', async ({ page }) => {
+    await  page.waitForTimeout(10000)
+    const Item= page.getByRole('link', {name: 'Samsung galaxy s6' })
+    await expect(Item).toBeVisible()
+    
+
+})
