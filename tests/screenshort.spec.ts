@@ -26,6 +26,7 @@ test('Screenshot Test', async ({ page }) =>{
         await page.goto('https://my-location.org/')
         await page.waitForTimeout(3000)
         await expect(page.locator('#address')).toContainText('Maharashtra, India')
+        console.log("Location matched")
     })
 
 })

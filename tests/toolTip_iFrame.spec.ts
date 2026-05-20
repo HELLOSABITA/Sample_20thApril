@@ -34,4 +34,6 @@ test('Autocomplete Test', async ({ page }) =>{
     }
 
 await expect(autoInp).toHaveValue(expectedText)
+//chnage 005
+console.log("tohave text matched")
 })
